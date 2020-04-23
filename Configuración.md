@@ -21,4 +21,10 @@ Sigue estos pasos para utilizar _**WPFBootstrapUI**_ en tu aplicación.
 
 ## Verás como cambia el aspecto de tu ventana y tus controles.
 
+![](https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/alert.png)
+
+![](https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/badge.png)
+
 ![](https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/Sample%20Image.jpeg)
+
+![](https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/button.png)
