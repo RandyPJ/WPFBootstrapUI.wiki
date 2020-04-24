@@ -1,6 +1,6 @@
-Sigue estos pasos para utilizar _**WPFBootstrapUI**_ en tu aplicación.
-
-## Agrega los recursos (resources) en el archivo App.xaml de tu aplicación.
+* Crea un nuevo proyecto WPF.
+* Instala el paquete nuget: _Install-Package WPFBootrapUI_   (Coming soon).
+* Edita el archivo App.xaml y agrega el siguiente código **XAML**:
 
 <Application x:Class="BootstrapUISample.App"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
@@ -17,6 +17,41 @@ Sigue estos pasos para utilizar _**WPFBootstrapUI**_ en tu aplicación.
         </ResourceDictionary>
     </Application.Resources>
 </Application>
+
+_Edite el MainWindow.xaml con el siguiente código:_
+
+   <Window .  .  .
+
+    xmlns:bootstrap="http://schemas.softcode.com/WPFBootrapUI"
+    xmlns:iconPacks="http://metro.mahapps.com/winfx/xaml/iconpacks"
+    xmlns:local="clr-namespace:BootstrapUISample"
+    Title="MainWindow"
+    Width="800"
+    Height="450"
+    Icon="{iconPacks:FontAwesomeImage Kind=BootstrapBrands, Brush=White}"
+    Style="{StaticResource Window-Primary}"
+    WindowStartupLocation="CenterScreen"
+    WindowState="Maximized">
+  
+     <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <bootstrap:Alert
+            Grid.Row="0"
+            Content="Hola Mundo"
+            Style="{StaticResource Alert-Primary}" />
+       
+        <Button
+            Grid.Row="1"
+            Content="Hello World"
+            Style="{StaticResource btn-primary}" />
+    </Grid>
+ </Window>
+ 
+
 
 
 ## Verás como cambia el aspecto de tu ventana y tus controles.
