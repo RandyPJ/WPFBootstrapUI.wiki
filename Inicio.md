@@ -14,16 +14,14 @@ Bienvenidos a WPFBootstrapUI wiki
        <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/combobox.png">ComboBox</a></td>
      </tr>
     <tr>
-       <td>TabControl</td>
-       <td>GroupBox</td>
-       <td>Window</td>
-       <td>ComboBox</td>
+         <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/groupbox.png">GroupBox</a></td>
+         <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/combobox.png">ComboBox</a></td>
      </tr>
      <tr>
-       <td>TextBox</td>
-       <td>ToolTip</td>
-       <td>ListBox</td>
-       <td>ListView</td>
+       <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/textbox.png">TextBox</a></td>
+       <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/tooltip.png">ToolTip</a></td>
+          <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/listbox.png">ListBox</a></td>
+          <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/listview.png">ListView</a></td>
      </tr>
    </tbody>
 </table>
