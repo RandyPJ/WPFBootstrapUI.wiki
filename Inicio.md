@@ -8,10 +8,10 @@ Bienvenidos a WPFBootstrapUI wiki
 <table>
    <tbody>
      <tr>
-       <td>[Button](https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/button.png)</td>
-       <td>CheckBox</td>
-       <td>RadioButton</td>
-       <td>ComboBox</td>
+       <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/button.png">Button</a></td>
+       <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/checkbox.png">CheckBox</a></td>
+       <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/radiobutton.png">RadioButton</a></td>
+       <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/combobox.png">ComboBox</a></td>
      </tr>
     <tr>
        <td>TabControl</td>
