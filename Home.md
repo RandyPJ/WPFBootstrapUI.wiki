@@ -1,7 +1,7 @@
 Bienvenidos a WPFBootstrapUI wiki
 
 
-### Controles Personalizados
+### Styled controls
 
 <table>
    <tbody>
@@ -27,7 +27,7 @@ Bienvenidos a WPFBootstrapUI wiki
    </tbody>
 </table>
 
-### Controles adicionales
+### Custom controls
 
 <table>
    <tbody>
