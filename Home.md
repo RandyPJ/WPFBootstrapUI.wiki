@@ -1,4 +1,4 @@
-Bienvenidos a WPFBootstrapUI wiki
+Welcome to WPFBootstrapUI wiki
 
 
 ### Styled controls
