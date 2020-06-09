@@ -14,15 +14,17 @@ Welcome to WPFBootstrapUI wiki
   </td>
        </tr>
      <tr>
-       <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/textbox.png">TextBox</a></td>
+       <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/textbox.png">TextBox</a>
+<td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/paswordbox.gif">PasswordBox</a></td>
        <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/tooltip.png">ToolTip</a></td>
           <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/listbox.png">ListBox</a></td>
-          <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/listview.png">ListView</a></td>
+        
      
 </tr>
 <tr>
 <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/popover.png">PopOver</a></td>
-<td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/progressbar.png">ProgressBar</a></td>
+<td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/progressbar.png">ProgressBar</a>
+  <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/listview.png">ListView</a></td></td>
 </tr>
    </tbody>
 </table>
