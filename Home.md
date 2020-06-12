@@ -37,6 +37,7 @@ Welcome to WPFBootstrapUI wiki
        <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/alert.png">Alert</a></td>
        <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/badge.png">Badge</a></td>
        <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/modalgif.gif">Modal</a></td>
+ <td><a href="https://github.com/RandyPJ/WPFBootstrapUI/blob/master/WPFBootstrapUI/images/spinner.gif">Spinner</a></td>
      </tr>
    </tbody>
 </table>
